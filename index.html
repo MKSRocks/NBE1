@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NBE1 / Lumi Vale</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#08131c;color:#f6e8cd;font:16px/1.5 system-ui}main{max-width:1150px;margin:auto;display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:100vh}figure{margin:0;position:relative;display:grid;place-items:center;background:radial-gradient(ellipse,#17505b,transparent 68%)}figure:before{content:"";position:absolute;width:78%;aspect-ratio:1;border:1px solid #eabd6960;border-radius:100%;box-shadow:0 0 0 10px #eabd6909}img{width:100%;height:86vh;object-fit:contain;position:relative}article{padding:6%}b,small{font: bold 12px monospace;letter-spacing:.16em;color:#f7998d}h1{font:normal clamp(54px,7vw,94px)/1 Georgia;margin:18px 0;color:#ffdf9c}p{color:#bacbd2;max-width:46ch}section{border-block:1px solid #35505b;padding:20px 0;margin:28px 0 16px}header,nav{display:flex;justify-content:space-between;gap:8px}button{flex:1;background:#173443;color:white;border:1px solid #466474;padding:14px 5px;cursor:pointer;font-weight:bold;border-radius:4px}button:hover,button:focus-visible{background:#76e7d1;color:#08131c}button:disabled{opacity:.35;cursor:default}#reset{background:none;color:#ffdf9c;border:none;text-decoration:underline}#track{display:flex;gap:5px;margin:18px 0}i{flex:1;height:9px;background:#29404d}i.on{background:#ef5362}output{display:block;min-height:54px;color:#ffe5ae} @media(max-width:720px){main{display:block}img{height:43vh}figure:before{width:55%;max-width:36vh}article{padding:16px 6%}h1{font-size:50px;margin:8px 0}section{margin-top:14px}}
+</style>
+<main><figure><img src="Lumi.png" alt="Lumi Vale, a blonde feline courier with a katana"></figure>
+<article><b>MKS &nbsp; / &nbsp; NBE1 &nbsp; + &nbsp; NIGHT COURIER</b>
+<h1>Lumi Vale</h1>
+<p>Every midnight, Lumi carries letters across the abandoned viaduct. Tonight one is addressed to her, in her own handwriting.</p>
+<section><header><small>THE LAST CROSSING</small><small id="stats"></small></header>
+<div id="track"></div><output aria-live="polite" id="msg"></output>
+<nav><button id="walk">Walk +1</button><button id="dash">Dash +3</button><button id="slash">Slash +1</button></nav></section>
+<p>Cross 11 spans in 7 turns. Walk to gain one focus. Dash spends two. During an ambush, only Slash moves you safely and costs one focus.</p><button id="reset">Restart crossing</button></article></main>
+<script src="crossing.js"></script>
+</html>
+
